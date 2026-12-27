@@ -1,8 +1,8 @@
 
-# BACKROOMS: LEVEL 0
-### README — Panduan Instalasi & Gameplay
+# BACKROOMS: LEVEL 0 🟨🟨🟨
+### README — Panduan Instalasi & Gameplay🎮
 
-## 1. Cara Menjalankan Game
+## 1. Cara Menjalankan Game🎮
 
 1. Buka file `BackroomsLevel0.rbxlx` menggunakan **Roblox Studio**.
 2. Tekan **Play (F5)**.
@@ -11,7 +11,7 @@
 
 > Catatan: Workspace mungkin terlihat kosong saat mode Edit. Map akan muncul ketika game dijalankan.
 
-## 2. Kontrol Pemain
+## 2. Kontrol Pemain📍
 
 | Tombol | Fungsi |
 |---|---|
@@ -20,7 +20,7 @@
 | E | Mengambil kunci |
 | Tombol LARI (HP) | Berlari |
 
-## 3. Memasang Suara
+## 3. Memasang Suara🔊
 
 Suara harus diunggah menggunakan akun Roblox milikmu sendiri.
 
@@ -39,7 +39,7 @@ Hum = "rbxassetid://123456"
 
 Jika belum memasang audio, game tetap bisa dimainkan. Namun, suara ambient khusus tidak akan tersedia.
 
-## 4. Tujuan Permainan
+## 4. Tujuan Permainan🎮
 
 Kamu terjebak di Backrooms Level 0.
 
@@ -49,7 +49,7 @@ Untuk menemukan jalan keluar:
 2. Setelah mendapatkan semua kunci, cari dinding yang sesekali berkedip atau terlihat tembus.
 3. Dekati dinding tersebut untuk menemukan jalan menuju level berikutnya.
 
-## 5. Waspadai The Smiler!
+## 5. Waspadai The Smiler!👀
 
 Ada entitas yang mengintaimu di dalam Backrooms.
 
@@ -65,7 +65,7 @@ Berikut beberapa hal yang perlu diketahui:
 
 **Tips:** Jangan berlari sembarangan. Perhatikan lingkungan dan gunakan stamina dengan bijak.
 
-## 6. Pengaturan Game
+## 6. Pengaturan Game📖
 
 Jika ingin mengubah pengaturan, buka `ReplicatedStorage → Config`.
 
@@ -79,13 +79,13 @@ Beberapa pengaturan yang tersedia:
 | `Blackout.MinWait / MaxWait` | Mengatur interval mati lampu |
 | `Level1PlaceId` | Mengatur ID game Level 1 |
 
-### Rekomendasi Pengaturan
+### Rekomendasi Pengaturan🐸
 
 - **Lebih mudah:** Turunkan `Entity.UnseenSpeed` menjadi 20.
 - **Map lebih besar:** Atur `Map.Size = 61`.
 - **Lebih ringan untuk HP:** Atur `Map.Size = 31` dan `Map.WetPatches = 80`.
 
-## 7. Jika Terjadi Error
+## 7. Jika Terjadi Error🫗
 
 Jika game mengalami masalah:
 
@@ -98,6 +98,6 @@ Informasi tersebut akan membantu menemukan dan memperbaiki masalah.
 
 ---
 
-### SELAMAT MENJELAJAHI BACKROOMS
+### SELAMAT MENJELAJAHI BACKROOMS🟨🟨🟨
 
 *Remember: You're not alone.*
